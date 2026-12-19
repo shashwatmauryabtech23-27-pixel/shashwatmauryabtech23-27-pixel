@@ -60,6 +60,7 @@ This section is refreshed automatically every day from my public GitHub reposito
 <!-- REPOSITORIES:START -->
 | Repository | Description | Primary language | Stars |
 |---|---|---|---|
+| [**survey-campaign-builder**](https://github.com/shashwatmauryabtech23-27-pixel/survey-campaign-builder) | Explore the source code and project details. | JavaScript | ⭐ 0 |
 | [**my-portfolio**](https://github.com/shashwatmauryabtech23-27-pixel/my-portfolio) | Explore the source code and project details. | JavaScript | ⭐ 0 |
 | [**Bootcamp-FSD**](https://github.com/shashwatmauryabtech23-27-pixel/Bootcamp-FSD) | Explore the source code and project details. | JavaScript | ⭐ 0 |
 | [**WebDev-GenAI**](https://github.com/shashwatmauryabtech23-27-pixel/WebDev-GenAI) | Explore the source code and project details. | JavaScript | ⭐ 0 |
